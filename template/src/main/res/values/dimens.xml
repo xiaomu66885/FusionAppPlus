@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<dimen name="action_bar_size">16.0dip</dimen>
+<dimen name="button_normal_radius">2.0dip</dimen>
+<dimen name="dialog_title_size">18.0sp</dimen>
+<dimen name="drawer_list_icon_size">24.0dip</dimen>
+<dimen name="floating_action_button_marigin">16.0dip</dimen>
+<dimen name="inputbar_padding">12.0dip</dimen>
+<dimen name="inputbar_vertical_padding">8.0dip</dimen>
+<dimen name="item_decoration_height">1.0dip</dimen>
+<dimen name="item_padding">20.0dip</dimen>
+<dimen name="material_text_view_test_line_height">200.0px</dimen>
+<dimen name="mtrl_large_touch_target">100.0dip</dimen>
+<dimen name="permission_dp_3">3.0dip</dimen>
+<dimen name="project_item_text_value_text_size">15.0sp</dimen>
+<dimen name="project_item_title_text_size">15.0sp</dimen>
+<dimen name="searchbar_height">48.0dip</dimen>
+<dimen name="secondary_text_margin">2.0dip</dimen>
+<dimen name="small_padding">8.0dip</dimen>
+<dimen name="test_mtrl_calendar_day_cornerSize">52.0dip</dimen>
+<dimen name="third_grid">12.0dip</dimen>
+<dimen name="toolbar_icon_margin">16.0dip</dimen>
+<dimen name="toolbar_icon_size">24.0dip</dimen>
+<dimen name="ucrop_height_crop_aspect_ratio_text">40.0dip</dimen>
+<dimen name="ucrop_margin_top_controls_text">4.0dip</dimen>
+<dimen name="ucrop_margin_top_widget_text">10.0dip</dimen>
+<dimen name="ucrop_size_wrapper_rotate_button">50.0dip</dimen>
+<dimen name="ucrop_text_size_controls_text">11.0sp</dimen>
+<dimen name="ucrop_text_size_widget_text">13.0sp</dimen>
+<dimen name="view_general_spacing">16.0dip</dimen>
+<dimen name="view_normal_padding">16.0dip</dimen>
+</resources>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/ft_panel_root"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@color/windowLightBackground"
+    android:elevation="8.0dip">
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:orientation="vertical">
+
+        <!-- 76dp header: 20sp bold title + 12sp path + refresh / add / close icon buttons -->
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="76.0dip"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="20.0dip"
+            android:paddingEnd="4.0dip">
+
+            <LinearLayout
+                android:layout_width="0.0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.0"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@id/ft_title"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:singleLine="true"
+                    android:textColor="@color/textColorPrimary"
+                    android:textSize="20.0sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@id/ft_path"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2.0dip"
+                    android:ellipsize="middle"
+                    android:singleLine="true"
+                    android:textColor="@color/textColorSecondary"
+                    android:textSize="12.0sp" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:id="@id/ft_refresh"
+                android:layout_width="40.0dip"
+                android:layout_height="40.0dip"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+                    android:id="@id/ft_icon_refresh"
+                    android:layout_width="20.0dip"
+                    android:layout_height="20.0dip"
+                    android:layout_gravity="center" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@id/ft_btn_new"
+                android:layout_width="40.0dip"
+                android:layout_height="40.0dip"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+                    android:id="@id/ft_icon_new"
+                    android:layout_width="20.0dip"
+                    android:layout_height="20.0dip"
+                    android:layout_gravity="center" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@id/ft_close"
+                android:layout_width="40.0dip"
+                android:layout_height="40.0dip"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:focusable="true">
+                <ImageView
+                    android:id="@id/ft_close_icon"
+                    android:layout_width="20.0dip"
+                    android:layout_height="20.0dip"
+                    android:layout_gravity="center" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="1.0dip"
+            android:background="@color/windowBackground" />
+
+        <FrameLayout
+            android:layout_width="fill_parent"
+            android:layout_height="0.0dip"
+            android:layout_weight="1.0">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/ft_list"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:clipToPadding="false"
+                android:overScrollMode="ifContentScrolls"
+                android:paddingTop="6.0dip"
+                android:paddingBottom="16.0dip"
+                android:scrollbars="vertical" />
+
+            <TextView
+                android:id="@id/ft_empty"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:padding="24.0dip"
+                android:text="项目内暂无文件"
+                android:textColor="@color/textColorSecondary"
+                android:textSize="14.0sp"
+                android:visibility="gone" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@id/ft_snack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center|top"
+        android:layout_marginTop="10.0dip"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="12.0dip"
+        android:paddingTop="9.0dip"
+        android:paddingEnd="16.0dip"
+        android:paddingBottom="9.0dip"
+        android:visibility="gone">
+        <ImageView
+            android:id="@id/ft_snack_icon"
+            android:layout_width="18.0dip"
+            android:layout_height="18.0dip" />
+        <TextView
+            android:id="@id/ft_snack_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8.0dip"
+            android:singleLine="true"
+            android:textColor="@color/textColorPrimary"
+            android:textSize="13.0sp" />
+    </LinearLayout>
+</FrameLayout>

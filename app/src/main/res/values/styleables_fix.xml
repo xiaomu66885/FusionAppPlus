@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<declare-styleable name="AbsCustomSlider">
+    <attr name="inVerticalOrientation" />
+</declare-styleable>
+<declare-styleable name="AlertMessageView">
+    <attr name="action" />
+    <attr name="icon" />
+    <attr name="icon_gravity" />
+    <attr name="message" />
+    <attr name="message_type" />
+    <attr name="never_show_again_mark" />
+    <attr name="title" />
+</declare-styleable>
+<declare-styleable name="ColorPickerPreference">
+    <attr name="alphaSlider" />
+    <attr name="alphaSliderView" />
+    <attr name="border" />
+    <attr name="density" />
+    <attr name="initialColor" />
+    <attr name="lightnessSlider" />
+    <attr name="lightnessSliderView" />
+    <attr name="pickerButtonCancel" />
+    <attr name="pickerButtonOk" />
+    <attr name="pickerColorEdit" />
+    <attr name="pickerColorEditTextColor" />
+    <attr name="pickerTitle" />
+    <attr name="wheelType" />
+</declare-styleable>
+</resources>

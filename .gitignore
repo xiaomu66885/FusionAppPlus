@@ -1,0 +1,22 @@
+# Gradle / 构建产物
+.gradle/
+.kotlin/
+build/
+**/build/
+.cxx/
+**/.cxx/
+.acside/
+
+# 本地环境
+local.properties
+*.iml
+.idea/
+
+# 签名密钥：不要提交私钥
+tools/fusion-debug.jks
+*.jks
+*.keystore
+
+# 系统文件
+.DS_Store
+Thumbs.db

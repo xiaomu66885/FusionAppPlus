@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<color name="ItemBackground">#ff1c1b1f</color>
+<color name="colorPrimaryDark">#ff1c1b1f</color>
+<color name="dialogTitleColor">#ffe6e1e5</color>
+<color name="iconColor">#ffcac4d0</color>
+<color name="itemSecondaryTextColor">#ffcac4d0</color>
+<color name="textColorSecondary">#ffcac4d0</color>
+<color name="toolbarIconTint">#ffcac4d0</color>
+<color name="toolbarTextColor">#ffe6e1e5</color>
+<color name="windowBackground">#ff1c1b1f</color>
+<color name="windowLightBackground">#ff1c1b1f</color>
+</resources>

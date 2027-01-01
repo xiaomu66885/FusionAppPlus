@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<style name="AppTheme" parent="@style/FusionNextBase" />
+<style name="ApplicationTheme" parent="@style/FusionNextBase" />
+<style name="FusionNextBase" parent="@style/Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+<style name="Matisse.Zhihu" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="attr_7f040025">@color/zhihu_album_dropdown_count_text</item>
+        <item name="attr_7f040026">@color/zhihu_album_dropdown_title_text</item>
+        <item name="attr_7f040027">@android:color/white</item>
+        <item name="attr_7f040028">@drawable/ic_empty_zhihu</item>
+        <item name="attr_7f040029">@color/zhihu_album_empty_view</item>
+        <item name="attr_7f04002a">@color/zhihu_album_dropdown_thumbnail_placeholder</item>
+        <item name="attr_7f04006c">@color/zhihu_bottom_toolbar_apply</item>
+        <item name="attr_7f04006d">@color/zhihu_bottom_toolbar_bg</item>
+        <item name="attr_7f04006e">@color/zhihu_bottom_toolbar_preview</item>
+        <item name="attr_7f040088">@color/zhihu_capture</item>
+        <item name="colorPrimary">@color/zhihu_primary</item>
+        <item name="colorPrimaryDark">@color/zhihu_primary_dark</item>
+        <item name="attr_7f0401bd">@color/zhihu_item_checkCircle_backgroundColor</item>
+        <item name="attr_7f0401be">@color/zhihu_item_checkCircle_borderColor</item>
+        <item name="attr_7f0401bf">@color/zhihu_item_placeholder</item>
+        <item name="listPopupWindowStyle">@style/Popup.Zhihu</item>
+        <item name="attr_7f040298">@color/zhihu_page_bg</item>
+        <item name="attr_7f0402ca">@color/zhihu_preview_bottom_toolbar_apply</item>
+        <item name="attr_7f0402cb">@color/zhihu_preview_bottom_toolbar_back_text</item>
+        <item name="toolbar">@style/Toolbar.Zhihu</item>
+    </style>
+<style name="NightAppTheme" parent="@style/Theme.Material3.Dark.NoActionBar" />
+<style name="Permission" />
+<style name="Permission.Theme" parent="@style/Permission" />
+<style name="Permission.Theme.Activity" parent="@style/Permission.Theme">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowActionBar">false</item>
+    </style>
+<style name="Permission.Theme.Dialog" parent="@android:style/Theme.Material.Dialog.NoActionBar" />
+<style name="Permission.Widget.Progress" parent="@android:style/Widget.Material.ProgressBar" />
+<style name="Popup.Dracula" parent="@style/Widget.AppCompat.ListPopupWindow">
+        <item name="android:popupBackground">@color/dracula_album_popup_bg</item>
+    </style>
+<style name="Popup.Zhihu" parent="@style/Widget.AppCompat.Light.ListPopupWindow">
+        <item name="android:popupBackground">@color/zhihu_album_popup_bg</item>
+    </style>
+<style name="ShapeAppearanceOverlay" />
+<style name="Test.ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/test_mtrl_calendar_day_cornerSize</item>
+    </style>
+<style name="Test.Widget.MaterialComponents.MaterialCalendar" parent="">
+        <item name="dayInvalidStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="daySelectedStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day.Selected</item>
+        <item name="dayStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="dayTodayStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="rangeFillColor">@color/test_mtrl_calendar_day</item>
+        <item name="yearSelectedStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day.Selected</item>
+        <item name="yearStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="yearTodayStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day</item>
+    </style>
+<style name="Test.Widget.MaterialComponents.MaterialCalendar.Day" parent="">
+        <item name="itemFillColor">@color/test_mtrl_calendar_day</item>
+        <item name="itemShapeAppearance">@style/Test.ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="itemShapeAppearanceOverlay">@style/Test.ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="itemStrokeColor">@color/test_mtrl_calendar_day</item>
+        <item name="itemStrokeWidth">0.0dip</item>
+        <item name="itemTextColor">@color/test_mtrl_calendar_day</item>
+    </style>
+<style name="Test.Widget.MaterialComponents.MaterialCalendar.Day.Selected" parent="">
+        <item name="itemFillColor">@color/test_mtrl_calendar_day_selected</item>
+        <item name="itemShapeAppearance">@style/Test.ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="itemShapeAppearanceOverlay">@style/Test.ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="itemStrokeColor">@color/test_mtrl_calendar_day</item>
+        <item name="itemStrokeWidth">0.0dip</item>
+        <item name="itemTextColor">@color/test_mtrl_calendar_day_selected</item>
+    </style>
+<style name="TestStyleWithLineHeight" parent="@style/TestStyleWithoutLineHeight">
+        <item name="lineHeight">@dimen/material_text_view_test_line_height</item>
+    </style>
+<style name="TestStyleWithoutLineHeight" parent="@style/TextAppearance.AppCompat.Title">
+        <item name="android:textSize">20.0sp</item>
+    </style>
+<style name="TestThemeWithLineHeight" parent="@style/Theme.AppCompat.Light">
+        <item name="themeLineHeight">@dimen/material_text_view_test_line_height</item>
+    </style>
+<style name="Toolbar.Dracula" parent="@style/ThemeOverlay.AppCompat.Dark.ActionBar" />
+<style name="Toolbar.Zhihu" parent="@style/ThemeOverlay.AppCompat.Dark.ActionBar" />
+<style name="Widget.MaterialProgressBar.ProgressBar" parent="@android:style/Widget.ProgressBar">
+        <item name="android:maxWidth">48.0dip</item>
+        <item name="android:maxHeight">48.0dip</item>
+        <item name="android:indeterminateOnly">false</item>
+        <item name="android:indeterminateDrawable">@null</item>
+        <item name="android:minWidth">48.0dip</item>
+        <item name="android:minHeight">48.0dip</item>
+    </style>
+<style name="Widget.MaterialProgressBar.ProgressBar.Horizontal" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="android:maxHeight">16.0dip</item>
+        <item name="android:indeterminateDrawable">@null</item>
+        <item name="android:minHeight">16.0dip</item>
+    </style>
+<style name="Widget.MaterialProgressBar.ProgressBar.Large" parent="@style/Widget.MaterialProgressBar.ProgressBar">
+        <item name="android:maxWidth">76.0dip</item>
+        <item name="android:maxHeight">76.0dip</item>
+        <item name="android:minWidth">76.0dip</item>
+        <item name="android:minHeight">76.0dip</item>
+    </style>
+<style name="Widget.MaterialProgressBar.ProgressBar.Small" parent="@style/Widget.MaterialProgressBar.ProgressBar">
+        <item name="android:maxWidth">16.0dip</item>
+        <item name="android:maxHeight">16.0dip</item>
+        <item name="android:minWidth">16.0dip</item>
+        <item name="android:minHeight">16.0dip</item>
+    </style>
+<style name="actionActivity" parent="@android:style/Theme.Translucent.NoTitleBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+</resources>

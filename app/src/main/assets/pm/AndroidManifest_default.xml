@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FusionApp 项目 AndroidManifest.xml 预设。可自由编辑本文件；打包时会编译成本工程的最终清单。 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="{{VERSION_CODE}}"
+    android:versionName="{{VERSION_NAME}}"
+    package="{{PACKAGE_NAME}}">
+
+    <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34" />
+
+{{USES_PERMISSIONS}}
+    <application
+        android:name="com.android.aluaide.core.FusionApplication"
+        android:allowBackup="true"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:extractNativeLibs="true"
+        android:icon="@drawable/icon"
+        android:label="{{APP_NAME}}"
+        android:largeHeap="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:resizeableActivity="true"
+        android:supportsPictureInPicture="true"
+        android:supportsRtl="true"
+        android:theme="@style/ApplicationTheme"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name="com.android.aluaide.core.WelcomeActivity"
+            android:configChanges="keyboardHidden|orientation"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="fusion" />
+            </intent-filter>
+        </activity>
+        <provider
+            android:name="com.android.aluaide.core.MyFileProvider"
+            android:authorities="{{PACKAGE_NAME}}.FileProvider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/web_files_public" />
+        </provider>
+        <activity
+            android:name="com.android.aluaide.core.FusionActivity"
+            android:configChanges="orientation|screenSize"
+            android:hardwareAccelerated="true"
+            android:label="{{APP_NAME}}"
+            android:theme="@style/AppTheme"
+            android:windowSoftInputMode="stateAlwaysHidden" />
+        <activity
+            android:name="com.android.aluaide.core.CrashActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleInstance"
+            android:process=":crash"
+            android:theme="@style/AppTheme" />
+        <activity
+            android:name="com.android.aluaide.core.webcore.ActionActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:launchMode="standard"
+            android:theme="@style/actionActivity"
+            android:windowSoftInputMode="stateAlwaysHidden" />
+        <meta-data
+            android:name="android.vendor.full_screen"
+            android:value="true" />
+        <provider
+            android:name="com.download.library.DownloadFileProvider"
+            android:authorities="{{PACKAGE_NAME}}.DownloadFileProvider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/download_files_public" />
+        </provider>
+        <receiver
+            android:name="com.download.library.NotificationCancelReceiver"
+            android:exported="false" />
+        <!-- 可以在 application 内自由添加 activity / service / receiver / provider / meta-data 等组件。 -->
+    </application>
+</manifest>

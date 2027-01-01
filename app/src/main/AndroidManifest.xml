@@ -1,0 +1,737 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    android:compileSdkVersion="37"
+    android:compileSdkVersionCodename="17"
+    package="com.android.aluaide"
+    platformBuildVersionCode="37"
+    platformBuildVersionName="17"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 允许该应用创建网络套接字和使用自定义网络协议。浏览器和其他某些应用提供了向互联网发送数据的途径，因此应用无需该权限即可向互联网发送数据。 -->
+    <uses-permission
+        android:name="android.permission.INTERNET" />
+    <!-- 允许该应用查看网络连接的相关信息，例如存在和连接的网络。 -->
+    <uses-permission
+        android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- 允许应用更改网络连接的状态。 -->
+    <uses-permission
+        android:name="android.permission.CHANGE_NETWORK_STATE" />
+    <!-- 允许该应用查看WLAN网络的相关信息，例如是否启用了WLAN以及连接的WLAN设备的名称。 -->
+    <uses-permission
+        android:name="android.permission.ACCESS_WIFI_STATE" />
+    <!-- 允许该应用与WLAN接入点建立和断开连接，以及更改WLAN网络的设备配置。 -->
+    <uses-permission
+        android:name="android.permission.CHANGE_WIFI_STATE" />
+    <!-- 允许该应用使用多播地址接收发送到WLAN网络上所有设备（而不仅仅是您的手机）的数据包。该操作的耗电量比非多播模式要大。 -->
+    <uses-permission
+        android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <uses-permission
+        android:name="android.permission.ACCESS_WIMAX_STATE" />
+    <uses-permission
+        android:name="android.permission.CHANGE_WIMAX_STATE" />
+    <!-- 此应用只有在前台运行时才能获取您的精确位置信息。您的手机必须支持并开启这些位置信息服务，此应用才能使用这些服务。这可能会增加耗电量。 -->
+    <uses-permission
+        android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <!-- 此应用只能在前台根据网络来源（例如手机信号塔和 WLAN 网络）获取您的位置信息。您的手机必须支持并开启这些位置信息服务，此应用才能使用这些服务。 -->
+    <uses-permission
+        android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <!-- 允许该应用使用其他的位置信息提供程序命令。此权限使该应用可以干扰GPS或其他位置信息源的运作。 -->
+    <uses-permission
+        android:name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS" />
+    <uses-permission
+        android:name="android.permission.INSTALL_LOCATION_PROVIDER" />
+    <!-- 如果另外授予大致位置信息或精确位置信息访问权限，该应用便可在后台运行时使用位置信息。 -->
+    <uses-permission
+        android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+    <!-- 允许该应用读取您共享存储空间中的内容。 -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <!-- 允许该应用写入您共享存储空间中的内容。 -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission
+        android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+    <!-- 允许应用读取您共享存储空间中的图片文件。 -->
+    <uses-permission
+        android:name="android.permission.READ_MEDIA_IMAGES" />
+    <!-- 允许应用读取您共享存储空间中的视频文件。 -->
+    <uses-permission
+        android:name="android.permission.READ_MEDIA_VIDEO" />
+    <!-- 允许应用读取您共享存储空间中的音频文件。 -->
+    <uses-permission
+        android:name="android.permission.READ_MEDIA_AUDIO" />
+    <!-- 允许该应用访问设备的电话功能。此权限可让该应用确定本机号码和设备 ID、是否正处于通话状态以及拨打的号码。 -->
+    <uses-permission
+        android:name="android.permission.READ_PHONE_STATE" />
+    <!-- 允许该应用在您未执行操作的情况下拨打电话号码。此权限可能会导致意外收费或呼叫。请注意，此权限不允许该应用拨打紧急电话号码。恶意应用可通过拨打电话产生相关费用，而无需您的确认。 -->
+    <uses-permission
+        android:name="android.permission.CALL_PHONE" />
+    <!-- 允许该应用访问设备上的电话号码。 -->
+    <uses-permission
+        android:name="android.permission.READ_PHONE_NUMBERS" />
+    <!-- 允许该应用接听来电。 -->
+    <uses-permission
+        android:name="android.permission.ANSWER_PHONE_CALLS" />
+    <!-- 允许应用在拨出电话时查看拨打的电话号码，并选择改为拨打其他号码或完全中止通话。 -->
+    <uses-permission
+        android:name="android.permission.PROCESS_OUTGOING_CALLS" />
+    <uses-permission
+        android:name="android.permission.ADD_VOICEMAIL" />
+    <!-- 允许该应用拨打和接听SIP电话。 -->
+    <uses-permission
+        android:name="android.permission.USE_SIP" />
+    <!-- 允许该应用发送短信。此权限可能会导致意外收费。恶意应用可能会未经您的确认而发送短信，由此产生相关费用。 -->
+    <uses-permission
+        android:name="android.permission.SEND_SMS" />
+    <!-- 允许该应用接收和处理短信。这就意味着，该应用可能会监视发送到您设备的短信，或删除发送到您设备的短信而不向您显示。 -->
+    <uses-permission
+        android:name="android.permission.RECEIVE_SMS" />
+    <!-- 此应用可读取您手机上存储的所有短信。 -->
+    <uses-permission
+        android:name="android.permission.READ_SMS" />
+    <!-- 允许该应用接收和处理 WAP 消息。此权限包括监视发送给您的消息或删除发送给您的消息而不向您显示的功能。 -->
+    <uses-permission
+        android:name="android.permission.RECEIVE_WAP_PUSH" />
+    <!-- 允许该应用接收和处理彩信。这就意味着，该应用可能会监视发送到您设备的彩信，或删除发送到您设备的彩信而不向您显示。 -->
+    <uses-permission
+        android:name="android.permission.RECEIVE_MMS" />
+    <!-- 允许应用读取您的设备收到的小区广播消息。小区广播消息是在某些地区发送的、用于发布紧急情况警告的提醒信息。恶意应用可能会在您收到小区紧急广播时干扰您设备的性能或操作。 -->
+    <uses-permission
+        android:name="android.permission.READ_CELL_BROADCASTS" />
+    <!-- 此应用可随时使用相机拍摄照片和录制视频。 -->
+    <uses-permission
+        android:name="android.permission.CAMERA" />
+    <!-- 此应用可随时使用麦克风进行录音。 -->
+    <uses-permission
+        android:name="android.permission.RECORD_AUDIO" />
+    <!-- 允许该应用修改全局音频设置，例如音量和用于输出的扬声器。 -->
+    <uses-permission
+        android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission
+        android:name="android.permission.CAPTURE_VIDEO_OUTPUT" />
+    <uses-permission
+        android:name="android.permission.CAPTURE_SECURE_VIDEO_OUTPUT" />
+    <!-- 允许该应用查看手机上的蓝牙配置，以及与配对设备建立连接或接受其连接请求。 -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH" />
+    <!-- 允许应用配置本地蓝牙手机，并允许其查找远程设备且与之配对。 -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADMIN" />
+    <!-- 允许该应用发现附近的蓝牙设备并与其配对 -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN" />
+    <!-- 允许该应用连接到已配对的蓝牙设备 -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_CONNECT" />
+    <!-- 允许该应用向附近的蓝牙设备广播 -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADVERTISE" />
+    <!-- 允许该应用读取您手机上存储的联系人的相关数据，包括您通过打电话、发送电子邮件或以其他方式与特定个人通信的频率。此权限可让应用保存您的联系人数据，而恶意应用可能会在您不知情的情况下分享联系人数据。 -->
+    <uses-permission
+        android:name="android.permission.READ_CONTACTS" />
+    <!-- 允许该应用修改您手机上存储的联系人的相关数据，包括您通过打电话、发送电子邮件或以其他方式与特定联系人通信的频率。此权限可让应用删除联系人数据。 -->
+    <uses-permission
+        android:name="android.permission.WRITE_CONTACTS" />
+    <!-- 允许该应用获取手机已知的帐号列表，其中可能包括由已安装的应用创建的所有帐号。 -->
+    <uses-permission
+        android:name="android.permission.GET_ACCOUNTS" />
+    <!-- 此应用可读取您手机上存储的所有日历活动，并分享或保存您的日历数据。 -->
+    <uses-permission
+        android:name="android.permission.READ_CALENDAR" />
+    <!-- 此应用可在手机上添加、移除或更改日历活动。此应用可能会以日历所有者的身份发送消息，或在不通知所有者的情况下更改活动。 -->
+    <uses-permission
+        android:name="android.permission.WRITE_CALENDAR" />
+    <!-- 允许该应用存取监测您身体状况的传感器所收集的数据，例如您的心率。 -->
+    <uses-permission
+        android:name="android.permission.BODY_SENSORS" />
+    <!-- 允许应用在后台运行时访问身体传感器数据，如心率、体温和血氧浓度。 -->
+    <uses-permission
+        android:name="android.permission.BODY_SENSORS_BACKGROUND" />
+    <!-- 允许该应用使用指纹硬件进行身份验证 -->
+    <uses-permission
+        android:name="android.permission.USE_FINGERPRINT" />
+    <!-- 允许该应用使用生物特征硬件进行身份验证 -->
+    <uses-permission
+        android:name="android.permission.USE_BIOMETRIC" />
+    <!-- 允许该应用显示通知 -->
+    <uses-permission
+        android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- 允许应用控制振动器。 -->
+    <uses-permission
+        android:name="android.permission.VIBRATE" />
+    <uses-permission
+        android:name="android.permission.FLASHLIGHT" />
+    <!-- 允许应用展开或收起状态栏。 -->
+    <uses-permission
+        android:name="android.permission.EXPAND_STATUS_BAR" />
+    <!-- 允许应用在系统完成引导后立即自动启动。这样可能会延长手机的启动时间，并允许应用始终运行，从而导致手机总体运行速度减慢。 -->
+    <uses-permission
+        android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- 此应用可显示在其他应用上方或屏幕的其他部分。这可能会妨碍您正常地使用应用，且其他应用的显示方式可能会受到影响。 -->
+    <uses-permission
+        android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <!-- 允许应用修改系统的设置数据。恶意应用可能会破坏您的系统配置。 -->
+    <uses-permission
+        android:name="android.permission.WRITE_SETTINGS" />
+    <uses-permission
+        android:name="android.permission.READ_SETTINGS" />
+    <!-- 允许该应用检索近期运行的和当前正在运行的任务的相关信息。此权限可让该应用了解设备上使用了哪些应用。 -->
+    <uses-permission
+        android:name="android.permission.GET_TASKS" />
+    <!-- 允许该应用将任务移动到前台和后台。该应用可能不经您的命令自行执行此操作。 -->
+    <uses-permission
+        android:name="android.permission.REORDER_TASKS" />
+    <!-- 允许应用请求安装文件包。 -->
+    <uses-permission
+        android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- 允许应用查看所有已安装的软件包。 -->
+    <uses-permission
+        android:name="android.permission.QUERY_ALL_PACKAGES" />
+    <!-- 允许该应用结束其他应用的后台进程。此权限可导致其他应用停止运行。 -->
+    <uses-permission
+        android:name="android.permission.KILL_BACKGROUND_PROCESSES" />
+    <!-- 允许该应用结束其他应用的后台进程。此权限可导致其他应用停止运行。 -->
+    <uses-permission
+        android:name="android.permission.RESTART_PACKAGES" />
+    <uses-permission
+        android:name="android.permission.CLEAR_APP_CACHE" />
+    <uses-permission
+        android:name="android.permission.DELETE_CACHE_FILES" />
+    <uses-permission
+        android:name="android.permission.DELETE_PACKAGES" />
+    <uses-permission
+        android:name="android.permission.INSTALL_PACKAGES" />
+    <uses-permission
+        android:name="android.permission.CLEAR_APP_USER_DATA" />
+    <uses-permission
+        android:name="android.permission.MASTER_CLEAR" />
+    <uses-permission
+        android:name="android.permission.SET_TIME" />
+    <!-- 允许应用更改手机的时区。 -->
+    <uses-permission
+        android:name="android.permission.SET_TIME_ZONE" />
+    <uses-permission
+        android:name="android.permission.REBOOT" />
+    <uses-permission
+        android:name="android.permission.DEVICE_POWER" />
+    <!-- 允许应用阻止手机进入休眠状态。 -->
+    <uses-permission
+        android:name="android.permission.WAKE_LOCK" />
+    <!-- 允许该应用停用键锁以及任何关联的密码安全措施。例如，让手机在接听来电时停用键锁，在通话结束后重新启用键锁。 -->
+    <uses-permission
+        android:name="android.permission.DISABLE_KEYGUARD" />
+    <!-- 允许应用设置系统壁纸。 -->
+    <uses-permission
+        android:name="android.permission.SET_WALLPAPER" />
+    <!-- 允许应用设置有关系统壁纸大小的提示。 -->
+    <uses-permission
+        android:name="android.permission.SET_WALLPAPER_HINTS" />
+    <uses-permission
+        android:name="android.permission.AUTHENTICATE_ACCOUNTS" />
+    <uses-permission
+        android:name="android.permission.MANAGE_ACCOUNTS" />
+    <uses-permission
+        android:name="android.permission.USE_CREDENTIALS" />
+    <uses-permission
+        android:name="android.permission.ACCOUNT_MANAGER" />
+    <!-- 允许应用与近距离无线通信(NFC)标签、卡和读取器通信。 -->
+    <uses-permission
+        android:name="android.permission.NFC" />
+    <!-- 允许应用接收与安全元件上发生的事务相关的信息。 -->
+    <uses-permission
+        android:name="android.permission.NFC_TRANSACTION_EVENT" />
+    <uses-permission
+        android:name="android.permission.USB_PERMISSION" />
+    <uses-permission
+        android:name="android.permission.BIND_PRINT_SERVICE" />
+    <uses-permission
+        android:name="android.permission.BIND_ACCESSIBILITY_SERVICE" />
+    <uses-permission
+        android:name="android.permission.BIND_TEXT_SERVICE" />
+    <uses-permission
+        android:name="android.permission.BIND_INPUT_METHOD" />
+    <uses-permission
+        android:name="android.permission.BIND_DEVICE_ADMIN" />
+    <uses-permission
+        android:name="android.permission.MANAGE_DEVICE_ADMINS" />
+    <uses-permission
+        android:name="android.permission.BIND_VPN_SERVICE" />
+    <uses-permission
+        android:name="android.permission.CONNECTIVITY_INTERNAL" />
+    <uses-permission
+        android:name="android.permission.PACKAGE_USAGE_STATS" />
+    <!-- 允许应用请求删除文件包。 -->
+    <uses-permission
+        android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+    <uses-permission
+        android:name="android.permission.REQUEST_OBSERVE_APP_USAGE" />
+    <uses-permission
+        android:name="android.permission.UPDATE_DEVICE_STATS" />
+    <uses-permission
+        android:name="android.permission.BATTERY_STATS" />
+    <!-- 允许该应用读取某个帐号的同步设置。例如，此权限可确定“联系人”应用是否与某个帐号同步。 -->
+    <uses-permission
+        android:name="android.permission.READ_SYNC_SETTINGS" />
+    <!-- 允许该应用修改某个帐号的同步设置。例如，此权限可用于在“联系人”应用与某个帐号之间启用同步。 -->
+    <uses-permission
+        android:name="android.permission.WRITE_SYNC_SETTINGS" />
+    <!-- 允许该应用读取某个帐号的同步统计信息，包括同步活动历史记录和同步数据量。 -->
+    <uses-permission
+        android:name="android.permission.READ_SYNC_STATS" />
+    <uses-permission
+        android:name="android.permission.READ_USER_DICTIONARY" />
+    <uses-permission
+        android:name="android.permission.WRITE_USER_DICTIONARY" />
+    <uses-permission
+        android:name="android.permission.READ_INPUT_STATE" />
+    <uses-permission
+        android:name="android.permission.READ_SEARCH_INDEXABLES" />
+    <uses-permission
+        android:name="android.permission.READ_LOGS" />
+    <uses-permission
+        android:name="android.permission.DUMP" />
+    <uses-permission
+        android:name="android.permission.SET_DEBUG_APP" />
+    <uses-permission
+        android:name="android.permission.SET_PROCESS_LIMIT" />
+    <uses-permission
+        android:name="android.permission.SET_ALWAYS_FINISH" />
+    <uses-permission
+        android:name="android.permission.SIGNAL_PERSISTENT_PROCESSES" />
+    <!-- 允许应用检索其代码、数据和缓存大小 -->
+    <uses-permission
+        android:name="android.permission.GET_PACKAGE_SIZE" />
+    <uses-permission
+        android:name="android.permission.REGISTER_WINDOW_MANAGER_LISTENERS" />
+    <uses-permission
+        android:name="android.permission.REGISTER_SIM_PHONE_NUMBER" />
+    <!-- 允许其他应用接收由该应用的服务从云端发送到设备的消息。 使用此服务会产生流量消耗。如果是恶意应用，可能会带来超高的流量消耗。 -->
+    <uses-permission
+        android:name="com.google.android.c2dm.permission.RECEIVE" />
+    <!-- 允许应用检索自身的安装引荐来源信息。 -->
+    <uses-permission
+        android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+    <!-- 如果您授予了此权限，发布商应用将可以直接或间接获取有效的广告 ID。 -->
+    <uses-permission
+        android:name="com.google.android.gms.permission.AD_ID" />
+    <uses-permission
+        android:name="com.huawei.android.launcher.permission.CHANGE_BADGE" />
+    <!-- 允许应用自行添加主屏幕快捷方式。 -->
+    <uses-permission
+        android:name="com.android.launcher.permission.INSTALL_SHORTCUT" />
+    <!-- 允许应用自行删除主屏幕快捷方式。 -->
+    <uses-permission
+        android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT" />
+    <!-- 允许应用程序读取主屏幕中的设置和快捷方式。 -->
+    <uses-permission
+        android:name="com.android.launcher.permission.READ_SETTINGS" />
+    <permission
+        android:name="com.android.aluaide.andpermission.bridge"
+        android:protectionLevel="signature" />
+    <uses-permission
+        android:name="com.android.aluaide.andpermission.bridge" />
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission
+        android:name="android.permission.POST_NOTIFICATIONS" />
+    <application
+        android:theme="@style/AppTheme"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launch"
+        android:name="com.android.aluaide.next.NextApp"
+        android:allowBackup="false"
+        android:largeHeap="true"
+        android:supportsRtl="true"
+        android:extractNativeLibs="true"
+        android:usesCleartextTraffic="true"
+        android:resizeableActivity="true"
+        android:supportsPictureInPicture="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:requestLegacyExternalStorage="true">
+        <activity
+            android:name="com.android.aluaide.devutil.apireader.ClassDetailsActivity"
+            android:exported="true" />
+        <activity
+            android:theme="@style/TransparentTheme"
+            android:name="com.android.aluaide.ImportActivity"
+            android:exported="true">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.VIEW" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+                <category
+                    android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:scheme="file" />
+                <data
+                    android:host="*" />
+                <data
+                    android:mimeType="*/*" />
+                <data
+                    android:pathPattern=".*\\.fap" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.VIEW" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+                <category
+                    android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:scheme="content" />
+                <data
+                    android:host="*" />
+                <data
+                    android:mimeType="*/*" />
+                <data
+                    android:pathPattern=".*\\..*\\.fap" />
+                <data
+                    android:pathPattern=".*\\..*\\..*\\.fap" />
+                <data
+                    android:pathPattern=".*\\..*\\..*\\..*\\.fap" />
+                <data
+                    android:pathPattern=".*\\..*\\..*\\..*\\..*\\.fap" />
+                <data
+                    android:pathPattern=".*\\..*\\..*\\..*\\..*\\..*\\.fap" />
+                <data
+                    android:pathPattern=".*\\.fap" />
+                <data
+                    android:pathPattern=".*\\..*\\.fam" />
+                <data
+                    android:pathPattern=".*\\..*\\..*\\.fam" />
+                <data
+                    android:pathPattern=".*\\..*\\..*\\..*\\.fam" />
+                <data
+                    android:pathPattern=".*\\..*\\..*\\..*\\..*\\.fam" />
+                <data
+                    android:pathPattern=".*\\..*\\..*\\..*\\..*\\..*\\.fam" />
+                <data
+                    android:pathPattern=".*\\.fam" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.android.aluaide.permpanel.PermEditorActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.android.aluaide.ui.fragment.manual.LuaDebugActivity" />
+        <activity
+            android:name="com.android.aluaide.ui.fragment.manual.ManualActivity" />
+        <activity
+            android:name="com.android.aluaide.devutil.design.IconDesignerActivity" />
+        <activity
+            android:name="com.android.aluaide.ui.GeneralActivity" />
+        <activity
+            android:name="com.android.aluaide.CrashActivity"
+            android:exported="true" />
+        <activity
+            android:name="com.android.aluaide.next.icons.IconDesignerActivity"
+            android:configChanges="orientation|screenSize|uiMode"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
+        <activity-alias
+            android:name="com.icon.designer.IconDesignerActivity"
+            android:exported="true"
+            android:targetActivity="com.android.aluaide.next.icons.IconDesignerActivity" />
+        <activity
+            android:name="com.android.aluaide.next.icons.IconLibraryActivity"
+            android:configChanges="orientation|screenSize|uiMode"
+            android:exported="true" />
+        <activity-alias
+            android:name="com.icon.designer.IconLibraryActivity"
+            android:exported="true"
+            android:targetActivity="com.android.aluaide.next.icons.IconLibraryActivity" />
+        <activity
+            android:name="com.icon.designer.EditorThemeActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.android.aluaide.next.JsDebugActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
+        <activity-alias
+            android:name="com.android.fatool.DebugWebActivity"
+            android:exported="true"
+            android:targetActivity="com.android.aluaide.next.JsDebugActivity" />
+        <activity
+            android:name="com.android.fatool.GuestbookActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.qm.fusionapp.SourceListActivity"
+            android:exported="true" />
+        <activity
+            android:name="com.android.supercontrol.WebViewActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.android.aluaide.next.ManualActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
+        <activity-alias
+            android:name="com.android.fatool.DocumentBrowserActivity"
+            android:exported="true"
+            android:targetActivity="com.android.aluaide.next.ManualActivity" />
+        <activity
+            android:name="com.android.aluaide.editor.ui.fragment.viewedit.webco.TextEditorActivity" />
+        <activity
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:name="com.yalantis.ucrop.UCropActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:label="@string/title_activity_login"
+            android:name="com.android.aluaide.user.login.LoginActivity" />
+        <activity
+            android:name="com.android.aluaide.user.forgetpassword.RetrievePasswordActivity" />
+        <activity
+            android:name="com.android.aluaide.user.signup.SignUpActivity" />
+        <activity
+            android:name="com.android.aluaide.editor.ui.activity.uiselector.UISelectorActivity"
+            android:exported="true" />
+        <activity
+            android:label="@string/title_icon_library"
+            android:name="com.android.aluaide.devutil.library.IconsLibraryActivity"
+            android:exported="true" />
+        <activity
+            android:label="@string/title_activity_editor"
+            android:name="com.android.aluaide.editor.ui.activity.EditorActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:windowSoftInputMode="stateAlwaysHidden|adjustResize" />
+        <activity
+            android:name="com.android.aluaide.next.AboutActivity"
+            android:exported="false"
+            android:label="关于" />
+        <activity
+            android:name="com.android.aluaide.next.RepairActivity"
+            android:exported="true" />
+        <activity-alias
+            android:name="com.android.aluaide.ProjectManagerActivity"
+            android:exported="true"
+            android:targetActivity="com.android.aluaide.next.RepairActivity" />
+        <activity
+            android:label="@string/app_name"
+            android:name="com.android.aluaide.MainActivity"
+            android:exported="true" />
+        <activity
+            android:theme="@android:style/Theme.Material.Light.NoActionBar"
+            android:exported="false"
+            android:process=":crash"
+            android:name="com.android.aluaide.next.CrashViewActivity" />
+        <provider
+            android:name="com.android.aluaide.next.CrashRecorder$Provider"
+            android:initOrder="1000"
+            android:authorities="com.android.aluaide.crashinit"
+            android:exported="false" />
+        <activity
+            android:label="@string/app_name"
+            android:name="com.android.aluaide.next.NextMainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Material3.DayNight.NoActionBar"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.MAIN" />
+                <category
+                    android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/actionActivity"
+            android:name="com.android.aluaide.core.webcore.ActionActivity"
+            android:exported="false"
+            android:launchMode="standard"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:windowSoftInputMode="stateAlwaysHidden" />
+        <provider
+            android:name="com.android.aluaide.core.MyFileProvider"
+            android:exported="false"
+            android:authorities="com.android.aluaide.FileProvider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/web_files_public" />
+        </provider>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:exported="false"
+            android:authorities="com.android.aluaide.install.file"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/install_file_paths" />
+        </provider>
+        <service
+            android:name="com.yanzhenjie.permission.bridge.BridgeService"
+            android:permission="com.android.aluaide.andpermission.bridge"
+            android:exported="false"
+            android:process=":permission">
+            <intent-filter>
+                <action
+                    android:name="com.android.aluaide.andpermission.bridge" />
+            </intent-filter>
+        </service>
+        <activity
+            android:theme="@style/Permission.Theme.Activity.Transparent"
+            android:name="com.yanzhenjie.permission.bridge.BridgeActivity"
+            android:permission="com.android.aluaide.andpermission.bridge"
+            android:exported="false"
+            android:process=":permission"
+            android:configChanges="orientation" />
+        <provider
+            android:name="com.yanzhenjie.permission.FileProvider"
+            android:exported="false"
+            android:authorities="com.android.aluaide.file.path.share"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/permission_file_paths" />
+        </provider>
+        <activity
+            android:name="com.android.aluaide.core.WelcomeActivity"
+            android:configChanges="keyboardHidden|orientation" />
+        <activity
+            android:theme="@style/AppTheme"
+            android:label="FusionCore"
+            android:name="com.android.aluaide.core.FusionActivity"
+            android:configChanges="orientation|screenSize"
+            android:windowSoftInputMode="stateAlwaysHidden"
+            android:hardwareAccelerated="true" />
+        <meta-data
+            android:name="android.vendor.full_screen"
+            android:value="true" />
+        <service
+            android:name="com.google.firebase.components.ComponentDiscoveryService"
+            android:exported="false"
+            android:directBootAware="true">
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.analytics.ktx.FirebaseAnalyticsKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.crashlytics.ktx.FirebaseCrashlyticsKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.dynamicloading.DynamicLoadingRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+        </service>
+        <activity
+            android:name="com.android.aluaide.next.MatisseActivity"
+            android:configChanges="orientation|screenSize|uiMode"
+            android:exported="false" />
+        <activity-alias
+            android:name="com.zhihu.matisse.ui.MatisseActivity"
+            android:exported="false"
+            android:targetActivity="com.android.aluaide.next.MatisseActivity" />
+        <activity
+            android:name="com.zhihu.matisse.internal.ui.AlbumPreviewActivity" />
+        <activity
+            android:name="com.zhihu.matisse.internal.ui.SelectedPreviewActivity" />
+        <receiver
+            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+            android:enabled="true"
+            android:exported="false" />
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementService"
+            android:enabled="true"
+            android:exported="false" />
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="true"
+            android:exported="false" />
+        <provider
+            android:name="com.google.firebase.provider.FirebaseInitProvider"
+            android:exported="false"
+            android:authorities="com.android.aluaide.firebaseinitprovider"
+            android:initOrder="100"
+            android:directBootAware="true" />
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+        <service
+            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+            android:exported="false">
+            <meta-data
+                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                android:value="cct" />
+        </service>
+        <service
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false" />
+        <receiver
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+            android:exported="false" />
+        <provider
+            android:name="com.download.library.DownloadFileProvider"
+            android:exported="false"
+            android:authorities="com.android.aluaide.DownloadFileProvider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/download_files_public" />
+        </provider>
+        <receiver
+            android:name="com.download.library.NotificationCancelReceiver"
+            android:exported="false" />
+        <activity
+            android:name="bin.mt.file.content.MTDataFilesWakeUpActivity"
+            android:exported="true"
+            android:taskAffinity="com.android.aluaide.MTDataFilesWakeUp"
+            android:excludeFromRecents="true"
+            android:noHistory="true" />
+        <provider
+            android:name="bin.mt.file.content.MTDataFilesProvider"
+            android:permission="android.permission.MANAGE_DOCUMENTS"
+            android:exported="true"
+            android:authorities="com.android.aluaide.MTDataFilesProvider"
+            android:grantUriPermissions="true">
+            <intent-filter>
+                <action
+                    android:name="android.content.action.DOCUMENTS_PROVIDER" />
+            </intent-filter>
+        </provider>
+        <activity
+            android:name="com.android.aluaide.project.SigningActivity"
+            android:exported="false"
+            android:label="签名配置"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="com.android.aluaide.permpanel.ManifestEditorActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode"
+            android:exported="false"
+            android:label="AndroidManifest.xml"
+            android:windowSoftInputMode="stateHidden|adjustResize" />
+        <activity
+            android:name="com.android.aluaide.next.editor.QuickBarSettingsActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|uiMode"
+            android:exported="false"
+            android:label="快捷功能栏"
+            android:windowSoftInputMode="stateHidden|adjustResize" />
+        <activity
+            android:name="com.android.aluaide.mcp.McpSettingsActivity"
+            android:exported="false"
+            android:label="MCP 服务"
+            android:windowSoftInputMode="adjustResize" />
+        <service
+            android:name="com.android.aluaide.mcp.McpServerService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="local MCP HTTP server for IDE tooling" />
+        </service>
+    </application>
+</manifest>

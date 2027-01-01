@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?selectableItemBackground" android:padding="@dimen/view_general_spacing" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/project_item_title_text_size" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/appbar_scrolling_view_behavior" style="@style/TitleStyle" />
+    <TextView android:textColor="@color/textColorSecondary" android:id="@id/info" android:paddingTop="@dimen/dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

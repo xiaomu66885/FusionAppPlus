@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/ft_row"
+    android:layout_width="fill_parent"
+    android:layout_height="48.0dip"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <ImageView
+        android:id="@id/ft_row_chevron"
+        android:layout_width="24.0dip"
+        android:layout_height="24.0dip"
+        android:scaleType="centerInside" />
+
+    <ImageView
+        android:id="@id/ft_row_icon"
+        android:layout_width="27.0dip"
+        android:layout_height="27.0dip"
+        android:layout_marginStart="3.0dip"
+        android:layout_marginEnd="11.0dip"
+        android:scaleType="centerInside" />
+
+    <TextView
+        android:id="@id/ft_row_name"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.0"
+        android:ellipsize="middle"
+        android:singleLine="true"
+        android:textColor="@color/textColorPrimary"
+        android:textSize="15.0sp" />
+
+    <FrameLayout
+        android:id="@id/ft_row_more"
+        android:layout_width="40.0dip"
+        android:layout_height="40.0dip"
+        android:layout_marginEnd="4.0dip"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:clickable="true"
+        android:focusable="true">
+        <ImageView
+            android:id="@id/ft_row_more_icon"
+            android:layout_width="20.0dip"
+            android:layout_height="20.0dip"
+            android:layout_gravity="center" />
+    </FrameLayout>
+</LinearLayout>

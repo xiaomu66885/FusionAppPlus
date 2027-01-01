@@ -1,0 +1,41 @@
+{
+  "config": {
+    "horizontalCount": 3,
+    "verticalCount": 2
+  },
+  "list": [
+    {
+      "id": "tool_001",
+      "title": "手册",
+      "icon": "ic_manual",
+      "weight": 0,
+      "visible": true,
+      "action": {
+        "type": "native",
+        "value": "com.android.aluaide.next.ManualActivity"
+      }
+    },
+    {
+      "id": "tool_002",
+      "title": "JS调试器",
+      "icon": "ic_js",
+      "weight": 0,
+      "visible": true,
+      "action": {
+        "type": "native",
+        "value": "com.android.aluaide.next.JsDebugActivity"
+      }
+    },
+    {
+      "id": "tool_003",
+      "title": "项目修复",
+      "icon": "ic_repair",
+      "weight": 1,
+      "visible": true,
+      "action": {
+        "type": "native",
+        "value": "com.android.aluaide.next.RepairActivity"
+      }
+    }
+  ]
+}

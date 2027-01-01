@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="action_authorize">授权</string>
+<string name="agentweb_camera">相机</string>
+<string name="agentweb_cancel">取消</string>
+<string name="agentweb_default_page_error">出错啦! 点击空白处刷新 ~</string>
+<string name="agentweb_download">下载</string>
+<string name="agentweb_download_task_has_been_exist">该任务已经存在 ， 请勿重复点击下载!</string>
+<string name="agentweb_file_chooser">文件</string>
+<string name="agentweb_honeycomblow">您正在使用手机流量 ， 继续下载该文件吗?</string>
+<string name="agentweb_leave_app_and_go_other_page">%s请求打开您的应用</string>
+<string name="agentweb_loading">加载中 ...</string>
+<string name="agentweb_max_file_length_limit">选择的文件不能大于%sMB</string>
+<string name="agentweb_tips">提示</string>
+<string name="app_name">FusionCore</string>
+<string name="copy_success">复制成功！</string>
+<string name="look_info_format" formatted="false">"选中链接：
+%s
+页面标题：
+%s
+页面链接：
+%s"</string>
+<string name="message_pay_success">支付成功！</string>
+<string name="title_tips_from_the_web">提示</string>
+<string name="toast_load_failed">加载失败！</string>
+<string name="web_download_confirm_message">确定下载 %s ?</string>
+<string name="web_download_started">开始下载..</string>
+<string name="web_download_success">下载成功！</string>
+<string name="web_menu_copy_link">复制链接</string>
+<string name="web_menu_look_image">查看图片</string>
+<string name="web_menu_look_info">查看信息</string>
+<string name="web_menu_open_link">打开链接</string>
+<string name="web_menu_save_image">保存图片</string>
+<string name="web_menu_share_image">分享图片</string>
+<string name="web_menu_share_link">分享链接</string>
+<string name="web_open">打开</string>
+<string name="web_page_info">信息</string>
+<string name="web_request_geolocation_permission">%s请求您的位置权限</string>
+<string name="agentweb_leave">离开</string>
+<string name="download_click_open">Tap to continue</string>
+<string name="download_coming_soon_download">Coming soon to download the file</string>
+<string name="download_current_downloaded_length">Downloaded:%s</string>
+<string name="download_current_downloading_progress">Downloading:%s</string>
+<string name="download_file_download">Download</string>
+<string name="download_paused">Paused</string>
+<string name="download_trickter">You have a new notice</string>
+    <string name="image_info" formatted="false">"链接：%s
+体积：%s
+尺寸：%s
+MD5：%s"</string>
+    <string name="toast_save_success">保存成功！</string>
+</resources>

@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<attr name="attr_7f040025" format="reference|color" />
+    <attr name="attr_7f040026" format="reference|color" />
+    <attr name="attr_7f040027" format="reference|color" />
+    <attr name="attr_7f040028" format="reference" />
+    <attr name="attr_7f040029" format="reference|color" />
+    <attr name="attr_7f04002a" format="reference|color" />
+    <attr name="alphaSlider" format="boolean" />
+    <attr name="alphaSliderView" format="reference" />
+    <attr name="animate_relativeTo" format="reference" />
+    <attr name="border" format="boolean" />
+    <attr name="attr_7f04006c" format="reference|color" />
+    <attr name="attr_7f04006d" format="reference|color" />
+    <attr name="attr_7f04006e" format="reference|color" />
+    <attr name="attr_7f040088" format="reference|color" />
+    <attr name="density" format="integer" />
+    <attr name="icon_gravity" format="integer">
+        <enum name="center" value="0" />
+        <enum name="top" value="1" />
+    </attr>
+    <attr name="inVerticalOrientation" format="boolean" />
+    <attr name="initialColor" format="integer" />
+    <attr name="attr_7f0401bd" format="reference|color" />
+    <attr name="attr_7f0401be" format="reference|color" />
+    <attr name="attr_7f0401bf" format="reference|color" />
+    <attr name="lightnessSlider" format="boolean" />
+    <attr name="lightnessSliderView" format="reference" />
+    <attr name="message" format="string" />
+    <attr name="message_type" format="integer">
+        <enum name="error" value="2" />
+        <enum name="normal" value="0" />
+        <enum name="warning" value="1" />
+    </attr>
+    <attr name="mpb_determinateCircularProgressStyle">
+        <enum name="dynamic" value="1" />
+        <enum name="normal" value="0" />
+    </attr>
+    <attr name="mpb_indeterminateTint" format="reference|color" />
+    <attr name="mpb_indeterminateTintMode">
+        <enum name="add" value="16" />
+        <enum name="multiply" value="14" />
+        <enum name="screen" value="15" />
+        <enum name="src_atop" value="9" />
+        <enum name="src_in" value="5" />
+        <enum name="src_over" value="3" />
+    </attr>
+    <attr name="mpb_progressBackgroundTint" format="reference|color" />
+    <attr name="mpb_progressBackgroundTintMode">
+        <enum name="add" value="16" />
+        <enum name="multiply" value="14" />
+        <enum name="screen" value="15" />
+        <enum name="src_atop" value="9" />
+        <enum name="src_in" value="5" />
+        <enum name="src_over" value="3" />
+    </attr>
+    <attr name="mpb_progressStyle">
+        <enum name="circular" value="0" />
+        <enum name="horizontal" value="1" />
+    </attr>
+    <attr name="mpb_progressTint" format="reference|color" />
+    <attr name="mpb_progressTintMode">
+        <enum name="add" value="16" />
+        <enum name="multiply" value="14" />
+        <enum name="screen" value="15" />
+        <enum name="src_atop" value="9" />
+        <enum name="src_in" value="5" />
+        <enum name="src_over" value="3" />
+    </attr>
+    <attr name="mpb_secondaryProgressTint" format="reference|color" />
+    <attr name="mpb_secondaryProgressTintMode">
+        <enum name="add" value="16" />
+        <enum name="multiply" value="14" />
+        <enum name="screen" value="15" />
+        <enum name="src_atop" value="9" />
+        <enum name="src_in" value="5" />
+        <enum name="src_over" value="3" />
+    </attr>
+    <attr name="mpb_setBothDrawables" format="boolean" />
+    <attr name="mpb_showProgressBackground" format="boolean" />
+    <attr name="mpb_useIntrinsicPadding" format="boolean" />
+    <attr name="never_show_again_mark" format="string" />
+    <attr name="attr_7f040298" format="reference|color" />
+    <attr name="pickerButtonCancel" format="reference|string" />
+    <attr name="pickerButtonOk" format="reference|string" />
+    <attr name="pickerColorEdit" format="boolean" />
+    <attr name="pickerColorEditTextColor" format="integer" />
+    <attr name="pickerTitle" format="reference|string" />
+    <attr name="attr_7f0402ca" format="reference|color" />
+    <attr name="attr_7f0402cb" format="reference|color" />
+    <attr name="themeLineHeight" format="dimension" />
+    <attr name="toolbar" format="reference" />
+    <attr name="ucrop_artv_ratio_title" format="string" />
+    <attr name="ucrop_artv_ratio_x" format="float" />
+    <attr name="ucrop_artv_ratio_y" format="float" />
+    <attr name="ucrop_aspect_ratio_x" format="float" />
+    <attr name="ucrop_aspect_ratio_y" format="float" />
+    <attr name="ucrop_circle_dimmed_layer" format="boolean" />
+    <attr name="ucrop_dimmed_color" format="color" />
+    <attr name="ucrop_frame_color" format="color" />
+    <attr name="ucrop_frame_stroke_size" format="dimension" />
+    <attr name="ucrop_grid_color" format="color" />
+    <attr name="ucrop_grid_column_count" format="integer" />
+    <attr name="ucrop_grid_row_count" format="integer" />
+    <attr name="ucrop_grid_stroke_size" format="dimension" />
+    <attr name="ucrop_show_frame" format="boolean" />
+    <attr name="ucrop_show_grid" format="boolean" />
+    <attr name="ucrop_show_oval_crop_frame" format="boolean" />
+    <attr name="wheelType">
+        <enum name="CIRCLE" value="1" />
+        <enum name="FLOWER" value="0" />
+    </attr>
+    
+    <attr name="action" />
+    <attr name="activityAction" />
+    <attr name="activityName" />
+    <attr name="adjustable" />
+    <attr name="allowDividerAbove" />
+    <attr name="allowDividerAfterLastItem" />
+    <attr name="allowDividerBelow" />
+    <attr name="alwaysExpand" />
+    <attr name="argType" />
+    <attr name="checkBoxPreferenceStyle" />
+    <attr name="clearTop" />
+    <attr name="data" />
+    <attr name="dataPattern" />
+    <attr name="defaultNavHost" />
+    <attr name="defaultValue" />
+    <attr name="dependency" />
+    <attr name="destination" />
+    <attr name="dialogIcon" />
+    <attr name="dialogLayout" />
+    <attr name="dialogMessage" />
+    <attr name="dialogPreferenceStyle" />
+    <attr name="dialogTitle" />
+    <attr name="disableDependentsState" />
+    <attr name="dropdownPreferenceStyle" />
+    <attr name="editTextPreferenceStyle" />
+    <attr name="enableCopying" />
+    <attr name="enabled" />
+    <attr name="enterAnim" />
+    <attr name="entries" />
+    <attr name="entryValues" />
+    <attr name="exitAnim" />
+    <attr name="finishPrimaryWithSecondary" />
+    <attr name="finishSecondaryWithPrimary" />
+    <attr name="fragment" />
+    <attr name="graph" />
+    <attr name="iconSpaceReserved" />
+    <attr name="initialExpandedChildrenCount" />
+    <attr name="isPreferenceVisible" />
+    <attr name="key" />
+    <attr name="launchSingleTop" />
+    <attr name="mimeType" />
+    <attr name="min" />
+    <attr name="navGraph" />
+    <attr name="negativeButtonText" />
+    <attr name="nullable" />
+    <attr name="order" />
+    <attr name="orderingFromXml" />
+    <attr name="persistent" />
+    <attr name="placeholderActivityName" />
+    <attr name="popEnterAnim" />
+    <attr name="popExitAnim" />
+    <attr name="popUpTo" />
+    <attr name="popUpToInclusive" />
+    <attr name="popUpToSaveState" />
+    <attr name="positiveButtonText" />
+    <attr name="preferenceCategoryStyle" />
+    <attr name="preferenceCategoryTitleTextAppearance" />
+    <attr name="preferenceCategoryTitleTextColor" />
+    <attr name="preferenceFragmentCompatStyle" />
+    <attr name="preferenceFragmentListStyle" />
+    <attr name="preferenceFragmentStyle" />
+    <attr name="preferenceInformationStyle" />
+    <attr name="preferenceScreenStyle" />
+    <attr name="preferenceStyle" />
+    <attr name="preferenceTheme" />
+    <attr name="primaryActivityName" />
+    <attr name="restoreState" />
+    <attr name="route" />
+    <attr name="secondaryActivityAction" />
+    <attr name="secondaryActivityName" />
+    <attr name="seekBarIncrement" />
+    <attr name="seekBarPreferenceStyle" />
+    <attr name="selectable" />
+    <attr name="shouldDisableView" />
+    <attr name="showSeekBarValue" />
+    <attr name="singleLineTitle" />
+    <attr name="splitLayoutDirection" />
+    <attr name="splitMinSmallestWidth" />
+    <attr name="splitMinWidth" />
+    <attr name="splitRatio" />
+    <attr name="startDestination" />
+    <attr name="summary" />
+    <attr name="summaryOff" />
+    <attr name="summaryOn" />
+    <attr name="switchPreferenceCompatStyle" />
+    <attr name="switchPreferenceStyle" />
+    <attr name="switchTextOff" />
+    <attr name="switchTextOn" />
+    <attr name="targetPackage" />
+    <attr name="updatesContinuously" />
+    <attr name="uri" />
+    <attr name="useSimpleSummaryProvider" />
+    <attr name="widgetLayout" />
+</resources>

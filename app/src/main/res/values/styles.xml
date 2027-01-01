@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ActionModeStyle" parent="@style/Widget.AppCompat.ActionMode">
+        <item name="titleTextStyle">@color/toolbarTextColor</item>
+    </style>
+    <style name="ActionModeTitleTextStyle" parent="@style/TextAppearance.AppCompat.Widget.ActionMode.Title">
+        <item name="android:textColor">@color/toolbarTextColor</item>
+    </style>    <style name="AndroidThemeColorAccentYellow">
+        <item name="android:colorAccent">#ffffff00</item>
+    </style>    <style name="FusionNextBase" parent="@style/Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="AppTheme" parent="@style/FusionNextBase" />    <style name="ApplicationTheme" parent="@style/FusionNextBase" />    <style name="BigButton">
+        <item name="android:textSize">15.0sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:insetTop">0.0dip</item>
+        <item name="android:insetBottom">0.0dip</item>
+        <item name="cornerRadius">@dimen/button_normal_radius</item>
+    </style>
+    <style name="BottomSheetDialog" parent="@style/Theme.Design.Light.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>    <style name="DefaultButtonStyle" parent="@style/Widget.MaterialComponents.Button">
+        <item name="android:stateListAnimator">@null</item>
+        <item name="backgroundTint">?colorAccent</item>
+        <item name="cornerRadius">4.0dip</item>
+    </style>
+    <style name="DialogAnimations" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/slide_right_in</item>
+        <item name="android:windowExitAnimation">@anim/slide_right_out</item>
+    </style>
+    <style name="EmptyTheme" />
+    <style name="FusionDefaultTheme" parent="@style/FusionNextBase" />    <style name="Matisse.Dracula" parent="@style/Theme.AppCompat.NoActionBar">
+        <item name="android:listPopupWindowStyle">@style/Popup.Dracula</item>
+        <item name="attr_7f040025">@color/dracula_album_dropdown_count_text</item>
+        <item name="attr_7f040026">@color/dracula_album_dropdown_title_text</item>
+        <item name="attr_7f040027">@android:color/white</item>
+        <item name="attr_7f040028">@drawable/ic_empty_dracula</item>
+        <item name="attr_7f040029">@color/dracula_album_empty_view</item>
+        <item name="attr_7f04002a">@color/dracula_album_dropdown_thumbnail_placeholder</item>
+        <item name="attr_7f04006c">@color/dracula_bottom_toolbar_apply</item>
+        <item name="attr_7f04006d">@color/dracula_bottom_toolbar_bg</item>
+        <item name="attr_7f04006e">@color/dracula_bottom_toolbar_preview</item>
+        <item name="attr_7f040088">@color/dracula_capture</item>
+        <item name="colorPrimary">@color/dracula_primary</item>
+        <item name="colorPrimaryDark">@color/dracula_primary_dark</item>
+        <item name="attr_7f0401bd">@color/dracula_item_checkCircle_backgroundColor</item>
+        <item name="attr_7f0401be">@color/dracula_item_checkCircle_borderColor</item>
+        <item name="attr_7f0401bf">@color/dracula_item_placeholder</item>
+        <item name="listPopupWindowStyle">@style/Popup.Dracula</item>
+        <item name="attr_7f040298">@color/dracula_page_bg</item>
+        <item name="attr_7f0402ca">@color/dracula_preview_bottom_toolbar_apply</item>
+        <item name="attr_7f0402cb">@color/dracula_preview_bottom_toolbar_back_text</item>
+        <item name="toolbar">@style/Toolbar.Dracula</item>
+    </style>
+    <style name="Matisse.Zhihu" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="attr_7f040025">@color/zhihu_album_dropdown_count_text</item>
+        <item name="attr_7f040026">@color/zhihu_album_dropdown_title_text</item>
+        <item name="attr_7f040027">@android:color/white</item>
+        <item name="attr_7f040028">@drawable/ic_empty_zhihu</item>
+        <item name="attr_7f040029">@color/zhihu_album_empty_view</item>
+        <item name="attr_7f04002a">@color/zhihu_album_dropdown_thumbnail_placeholder</item>
+        <item name="attr_7f04006c">@color/zhihu_bottom_toolbar_apply</item>
+        <item name="attr_7f04006d">@color/zhihu_bottom_toolbar_bg</item>
+        <item name="attr_7f04006e">@color/zhihu_bottom_toolbar_preview</item>
+        <item name="attr_7f040088">@color/zhihu_capture</item>
+        <item name="colorPrimary">@color/zhihu_primary</item>
+        <item name="colorPrimaryDark">@color/zhihu_primary_dark</item>
+        <item name="attr_7f0401bd">@color/zhihu_item_checkCircle_backgroundColor</item>
+        <item name="attr_7f0401be">@color/zhihu_item_checkCircle_borderColor</item>
+        <item name="attr_7f0401bf">@color/zhihu_item_placeholder</item>
+        <item name="listPopupWindowStyle">@style/Popup.Zhihu</item>
+        <item name="attr_7f040298">@color/zhihu_page_bg</item>
+        <item name="attr_7f0402ca">@color/zhihu_preview_bottom_toolbar_apply</item>
+        <item name="attr_7f0402cb">@color/zhihu_preview_bottom_toolbar_back_text</item>
+        <item name="toolbar">@style/Toolbar.Zhihu</item>
+    </style>
+    <style name="MatisseDefault" parent="@style/Matisse.Zhihu" />
+    <style name="NegativeButton">
+        <item name="android:textColor">@color/textColorSecondary</item>
+        <item name="backgroundTint">@color/windowBackground</item>
+        <item name="rippleColor">?colorAccent</item>
+    </style>
+    <style name="NightAppTheme" parent="@style/Theme.Material3.Dark.NoActionBar" />
+    <style name="Permission" />
+    <style name="Permission.MatchParent" parent="@style/Permission">
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">fill_parent</item>
+    </style>
+    <style name="Permission.Theme" parent="@style/Permission" />
+    <style name="Permission.Theme.Activity" parent="@style/Permission.Theme">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowActionBar">false</item>
+    </style>
+    <style name="Permission.Theme.Activity.Transparent" parent="@style/Permission.Theme.Activity">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+    <style name="Permission.Theme.Dialog" parent="@android:style/Theme.Material.Dialog.NoActionBar" />
+    <style name="Permission.Theme.Dialog.Transparent" parent="@style/Permission.Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowCloseOnTouchOutside">false</item>
+    </style>
+    <style name="Permission.Theme.Dialog.Wait" parent="@style/Permission.Theme.Dialog">
+        <item name="android:windowBackground">@drawable/permission_shape_wait_background</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowCloseOnTouchOutside">false</item>
+    </style>
+    <style name="Permission.Widget" parent="@style/Permission" />
+    <style name="Permission.Widget.Progress" parent="@android:style/Widget.Material.ProgressBar" />
+    <style name="Permission.Widget.Progress.Wait" parent="@style/Permission.Widget.Progress">
+        <item name="android:indeterminateOnly">true</item>
+        <item name="android:indeterminateTint">@android:color/white</item>
+    </style>
+    <style name="Permission.WrapContent" parent="@style/Permission">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="PickerEditText">
+        <item name="android:textSize">22.0sp</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">4.0dip</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:imeOptions">actionNext</item>
+    </style>    <style name="Popup.Dracula" parent="@style/Widget.AppCompat.ListPopupWindow">
+        <item name="android:popupBackground">@color/dracula_album_popup_bg</item>
+    </style>
+    <style name="Popup.Zhihu" parent="@style/Widget.AppCompat.Light.ListPopupWindow">
+        <item name="android:popupBackground">@color/zhihu_album_popup_bg</item>
+    </style>    <style name="PrimaryTint">
+        <item name="android:textColor">?colorAccent</item>
+        <item name="tint">?colorAccent</item>
+    </style>
+    <style name="PromptText" parent="@style/Widget.MaterialComponents.TextView">
+        <item name="android:textColor">?colorAccent</item>
+        <item name="android:padding">@dimen/view_general_spacing</item>
+    </style>    <style name="ShapeAppearance.MaterialComponents.Test" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10.0px</item>
+    </style>    <style name="ShapeAppearanceOverlay" />
+    <style name="ShapeAppearanceOverlay.App.CornerSize50Percent" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50.0%</item>
+    </style>
+    <style name="ShapeAppearanceOverlay.BottomLeftDifferentCornerSize" parent="@style/ShapeAppearanceOverlay">
+        <item name="cornerSizeBottomLeft">20.0px</item>
+    </style>
+    <style name="ShapeAppearanceOverlay.BottomRightCut" parent="@style/ShapeAppearanceOverlay">
+        <item name="cornerFamilyBottomRight">cut</item>
+    </style>
+    <style name="ShapeAppearanceOverlay.Cut" parent="@style/ShapeAppearanceOverlay">
+        <item name="cornerFamily">cut</item>
+    </style>
+    <style name="ShapeAppearanceOverlay.DifferentCornerSize" parent="@style/ShapeAppearanceOverlay">
+        <item name="cornerSize">20.0px</item>
+    </style>    <style name="ShapeAppearanceOverlay.TopLeftCut" parent="@style/ShapeAppearanceOverlay">
+        <item name="cornerFamilyTopLeft">cut</item>
+    </style>
+    <style name="ShapeAppearanceOverlay.TopRightDifferentCornerSize" parent="@style/ShapeAppearanceOverlay">
+        <item name="cornerSizeTopRight">20.0px</item>
+    </style>
+    <style name="Test.ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/test_mtrl_calendar_day_cornerSize</item>
+    </style>
+    <style name="Test.Theme.MaterialComponents.MaterialCalendar" parent="@style/Theme.MaterialComponents.Light">
+        <item name="materialCalendarStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar</item>
+    </style>
+    <style name="Test.Widget.MaterialComponents.MaterialCalendar" parent="">
+        <item name="dayInvalidStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="daySelectedStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day.Selected</item>
+        <item name="dayStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="dayTodayStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="rangeFillColor">@color/test_mtrl_calendar_day</item>
+        <item name="yearSelectedStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day.Selected</item>
+        <item name="yearStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="yearTodayStyle">@style/Test.Widget.MaterialComponents.MaterialCalendar.Day</item>
+    </style>
+    <style name="Test.Widget.MaterialComponents.MaterialCalendar.Day" parent="">
+        <item name="itemFillColor">@color/test_mtrl_calendar_day</item>
+        <item name="itemShapeAppearance">@style/Test.ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="itemShapeAppearanceOverlay">@style/Test.ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="itemStrokeColor">@color/test_mtrl_calendar_day</item>
+        <item name="itemStrokeWidth">0.0dip</item>
+        <item name="itemTextColor">@color/test_mtrl_calendar_day</item>
+    </style>
+    <style name="Test.Widget.MaterialComponents.MaterialCalendar.Day.Selected" parent="">
+        <item name="itemFillColor">@color/test_mtrl_calendar_day_selected</item>
+        <item name="itemShapeAppearance">@style/Test.ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="itemShapeAppearanceOverlay">@style/Test.ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day</item>
+        <item name="itemStrokeColor">@color/test_mtrl_calendar_day</item>
+        <item name="itemStrokeWidth">0.0dip</item>
+        <item name="itemTextColor">@color/test_mtrl_calendar_day_selected</item>
+    </style>
+    <style name="TestStyleWithLineHeight" parent="@style/TestStyleWithoutLineHeight">
+        <item name="lineHeight">@dimen/material_text_view_test_line_height</item>
+    </style>
+    <style name="TestStyleWithLineHeightAppearance">
+        <item name="android:textAppearance">@style/TestStyleWithLineHeight</item>
+    </style>
+    <style name="TestStyleWithThemeLineHeightAttribute" parent="@style/TestStyleWithoutLineHeight">
+        <item name="lineHeight">?themeLineHeight</item>
+    </style>
+    <style name="TestStyleWithoutLineHeight" parent="@style/TextAppearance.AppCompat.Title">
+        <item name="android:textSize">20.0sp</item>
+    </style>
+    <style name="TestThemeWithLineHeight" parent="@style/Theme.AppCompat.Light">
+        <item name="themeLineHeight">@dimen/material_text_view_test_line_height</item>
+    </style>
+    <style name="TestThemeWithLineHeightDisabled" parent="@style/TestThemeWithLineHeight">
+        <item name="textAppearanceLineHeightEnabled">false</item>
+    </style>    <style name="Theme.MaterialComponents.Light.BarSize" parent="@style/Theme.MaterialComponents.Light">
+        <item name="actionBarSize">@dimen/action_bar_size</item>
+    </style>    <style name="Theme.MaterialComponents.Light.LargeTouch" parent="@style/Theme.MaterialComponents.Light">
+        <item name="minTouchTargetSize">@dimen/mtrl_large_touch_target</item>
+    </style>    <style name="ThemeOverlay.MaterialComponents.Light.BottomSheetDialog" parent="@style/ThemeOverlay.MaterialComponents.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@style/Animation.MaterialComponents.BottomSheetDialog</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="bottomSheetStyle">@style/Widget.MaterialComponents.BottomSheet.Modal</item>
+        <item name="materialButtonStyle">@style/Widget.MaterialComponents.Button</item>
+    </style>    <style name="ThemeOverlayColorAccentRed">
+        <item name="android:colorAccent">#ffff0000</item>
+    </style>
+    <style name="TitleStyle">
+        <item name="android:textSize">@dimen/dialog_title_size</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/dialogTitleColor</item>
+    </style>
+    <style name="Toolbar" parent="@style/Widget.AppCompat.Light.ActionBar">
+        <item name="colorControlNormal">@color/toolbarIconTint</item>
+        <item name="iconTint">@color/toolbarIconTint</item>
+    </style>
+    <style name="Toolbar.Dracula" parent="@style/ThemeOverlay.AppCompat.Dark.ActionBar" />    <style name="Toolbar.Title" parent="@style/TextAppearance.AppCompat.Widget.ActionBar.Title">
+        <item name="android:textSize">18.0sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="titleTextColor">@color/toolbarTextColor</item>
+    </style>
+    <style name="Toolbar.Zhihu" parent="@style/ThemeOverlay.AppCompat.Dark.ActionBar" />
+    <style name="TransparentTheme" parent="@style/Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowTranslucentStatus">true</item>
+    </style>    <style name="Widget.MaterialProgressBar.ProgressBar" parent="@android:style/Widget.ProgressBar">
+        <item name="android:maxWidth">48.0dip</item>
+        <item name="android:maxHeight">48.0dip</item>
+        <item name="android:indeterminateOnly">false</item>
+        <item name="android:indeterminateDrawable">@null</item>
+        <item name="android:minWidth">48.0dip</item>
+        <item name="android:minHeight">48.0dip</item>
+    </style>
+    <style name="Widget.MaterialProgressBar.ProgressBar.Horizontal" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="android:maxHeight">16.0dip</item>
+        <item name="android:indeterminateDrawable">@null</item>
+        <item name="android:minHeight">16.0dip</item>
+    </style>
+    <style name="Widget.MaterialProgressBar.ProgressBar.Horizontal.NoPadding" parent="@style/Widget.MaterialProgressBar.ProgressBar.Horizontal">
+        <item name="android:maxHeight">4.0dip</item>
+        <item name="android:minHeight">4.0dip</item>
+    </style>
+    <style name="Widget.MaterialProgressBar.ProgressBar.Large" parent="@style/Widget.MaterialProgressBar.ProgressBar">
+        <item name="android:maxWidth">76.0dip</item>
+        <item name="android:maxHeight">76.0dip</item>
+        <item name="android:minWidth">76.0dip</item>
+        <item name="android:minHeight">76.0dip</item>
+    </style>
+    <style name="Widget.MaterialProgressBar.ProgressBar.Large.NoPadding" parent="@style/Widget.MaterialProgressBar.ProgressBar.Large">
+        <item name="android:maxWidth">66.5dip</item>
+        <item name="android:maxHeight">66.5dip</item>
+        <item name="android:minWidth">66.5dip</item>
+        <item name="android:minHeight">66.5dip</item>
+    </style>
+    <style name="Widget.MaterialProgressBar.ProgressBar.NoPadding" parent="@style/Widget.MaterialProgressBar.ProgressBar">
+        <item name="android:maxWidth">42.0dip</item>
+        <item name="android:maxHeight">42.0dip</item>
+        <item name="android:minWidth">42.0dip</item>
+        <item name="android:minHeight">42.0dip</item>
+    </style>
+    <style name="Widget.MaterialProgressBar.ProgressBar.Small" parent="@style/Widget.MaterialProgressBar.ProgressBar">
+        <item name="android:maxWidth">16.0dip</item>
+        <item name="android:maxHeight">16.0dip</item>
+        <item name="android:minWidth">16.0dip</item>
+        <item name="android:minHeight">16.0dip</item>
+    </style>
+    <style name="Widget.MaterialProgressBar.ProgressBar.Small.NoPadding" parent="@style/Widget.MaterialProgressBar.ProgressBar.Small">
+        <item name="android:maxWidth">14.0dip</item>
+        <item name="android:maxHeight">14.0dip</item>
+        <item name="android:minWidth">14.0dip</item>
+        <item name="android:minHeight">14.0dip</item>
+    </style>    <style name="actionActivity" parent="@android:style/Theme.Translucent.NoTitleBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+    <style name="projectItemParentStyle">
+        <item name="android:background">@color/ItemBackground</item>
+        <item name="android:padding">@dimen/item_padding</item>
+        <item name="android:clipChildren">false</item>
+        <item name="android:clipToPadding">false</item>
+        <item name="android:foreground">?selectableItemBackground</item>
+    </style>
+    <style name="projectItemTextValueStyle" parent="@style/Widget.AppCompat.TextView">
+        <item name="android:textSize">@dimen/project_item_text_value_text_size</item>
+        <item name="android:textColor">@color/itemSecondaryTextColor</item>
+    </style>
+    <style name="projectItemTitleStyle" parent="@style/Widget.AppCompat.TextView">
+        <item name="android:textSize">@dimen/project_item_title_text_size</item>
+        <item name="android:textColor">@color/textColorSecondary</item>
+    </style>
+    <style name="ucrop_ImageViewWidgetIcon">
+        <item name="android:layout_gravity">center</item>
+        <item name="android:duplicateParentState">true</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+    <style name="ucrop_TextViewCropAspectRatio">
+        <item name="android:textColor">@color/ucrop_scale_text_view_selector</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:duplicateParentState">true</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/ucrop_height_crop_aspect_ratio_text</item>
+    </style>
+    <style name="ucrop_TextViewWidget">
+        <item name="android:textSize">@dimen/ucrop_text_size_controls_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ucrop_color_widget_active</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/ucrop_margin_top_controls_text</item>
+        <item name="android:layout_centerHorizontal">true</item>
+    </style>
+    <style name="ucrop_TextViewWidgetText">
+        <item name="android:textSize">@dimen/ucrop_text_size_widget_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ucrop_color_widget_text</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/ucrop_margin_top_widget_text</item>
+        <item name="android:layout_centerHorizontal">true</item>
+    </style>
+    <style name="ucrop_WrapperIconState">
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:clickable">true</item>
+        <item name="android:layout_width">0.0dip</item>
+        <item name="android:layout_height">fill_parent</item>
+        <item name="android:layout_weight">1.0</item>
+        <item name="background">?selectableItemBackground</item>
+    </style>
+    <style name="ucrop_WrapperRotateButton">
+        <item name="android:clickable">true</item>
+        <item name="android:layout_width">@dimen/ucrop_size_wrapper_rotate_button</item>
+        <item name="android:layout_height">@dimen/ucrop_size_wrapper_rotate_button</item>
+        <item name="background">?selectableItemBackgroundBorderless</item>
+    </style>
+    <style name="diagnostic_popup_animation">
+        <item name="android:windowEnterAnimation">@anim/anim_diagnostic_tooltip_window_enter</item>
+        <item name="android:windowExitAnimation">@anim/anim_diagnostic_tooltip_window_exit</item>
+    </style>
+    <style name="text_action_popup_animation">
+        <item name="android:windowEnterAnimation">@anim/anim_text_action_popup_enter</item>
+        <item name="android:windowExitAnimation">@anim/anim_text_action_popup_exit</item>
+    </style>
+    <style name="FusionAlertDialog" parent="@style/ThemeOverlay.Material3.MaterialAlertDialog" />
+    <style name="FusionDialogShape" parent="" /></resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>    <string name="album_name_all">全部</string>
+    <string name="button_apply">使用(%1$d)</string>
+    <string name="button_apply_default">使用</string>
+    <string name="button_back">返回</string>
+    <string name="button_ok">我知道了</string>
+    <string name="button_original">原圖</string>
+    <string name="button_preview">預覽</string>
+    <string name="button_sure">确定(%1$d)</string>
+    <string name="button_sure_default">确定</string><string name="empty_text">還沒有圖片或影片</string>
+    <string name="error_file_type">不支援的文件類型</string>
+    <string name="error_no_video_activity">沒有支持影片預覽的應用程式</string>
+    <string name="error_over_count">最多只能選擇 %1$d 個文件</string>
+    <string name="error_over_count_default">您已經達到最大選擇數量</string>
+    <string name="error_over_quality">圖片質量太高</string>
+    <string name="error_type_conflict">不能同時選擇圖片和影片</string>
+    <string name="error_under_quality">圖片質量太低</string>    <string name="permission_name_activity_recognition">健身運動</string>
+    <string name="permission_name_calendar">日曆</string>
+    <string name="permission_name_call_log">通話記錄</string>
+    <string name="permission_name_camera">相機</string>
+    <string name="permission_name_contacts">手機賬號/通訊錄</string>
+    <string name="permission_name_location">位置信息</string>
+    <string name="permission_name_microphone">麥克風</string>
+    <string name="permission_name_phone">電話</string>
+    <string name="permission_name_sensors">身體感測器</string>
+    <string name="permission_name_sms">簡訊</string>
+    <string name="permission_name_storage">存儲空間</string>
+    <string name="permission_requesting">正在請求授權…</string>
+    <string name="photo_grid_capture">拍一張</string>    <string name="ucrop_error_input_data_is_absent">必須指定輸入以及輸出的 Uri</string>
+    <string name="ucrop_label_edit_photo">裁切</string>
+    <string name="ucrop_label_original">原始比例</string>
+    <string name="ucrop_menu_crop">裁切</string>
+    <string name="ucrop_mutate_exception_hint">在你的 App 內覆寫顏色資源檔 (ucrop_color_toolbar_widget) 使 5.0 以前裝置正常運作</string></resources>
